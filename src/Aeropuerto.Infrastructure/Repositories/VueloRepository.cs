@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Aeropuerto.Domain;
 using Aeropuerto.Application.Interfaces;
-using Aeropuero.Infraestructure.Data;
+using Aeropuerto.Infrastructure.Data;
 
 namespace Aeropuerto.Infrastructure.Repositories;
 

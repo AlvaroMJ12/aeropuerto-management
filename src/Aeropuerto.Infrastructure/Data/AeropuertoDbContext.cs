@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Aeropuerto.Domain;
 
-namespace Aeropuero.Infraestructure.Data;
+namespace Aeropuerto.Infrastructure.Data;
 
 public class AeropuertoDbContext : DbContext
 {
