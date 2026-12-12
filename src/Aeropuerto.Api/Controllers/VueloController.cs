@@ -17,7 +17,7 @@ public class VueloController : ControllerBase
     }
 
     [HttpGet]
-    public async Task<ActionResult<List<VueloResponseDTOs>>> GetAll()
+    public async Task<ActionResult<List<VueloResponseDtos>>> GetAll()
     {
         var vuelos = await _vueloRepository.GetAllAsync();
 

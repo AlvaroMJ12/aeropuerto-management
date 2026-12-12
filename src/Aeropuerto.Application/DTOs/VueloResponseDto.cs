@@ -1,6 +1,6 @@
 namespace Aeropuerto.Application.DTOs;
 
-public class VueloResponseDTOs
+public class VueloResponseDtos
 {
     public int Id {get; set;}
     public string NumeroVuelo {get; set;} = string.Empty;
